@@ -1,0 +1,19 @@
+{
+  "name": "Grainfather G30",
+  "efficiency": 85,
+  "boilOffPerHr": 3.5,
+  "grainAbsorption": 0.8,
+  "mashThickness": 3.0,
+  "mashDeadspace": 3.5,
+  "kettleLoss": 2.0,
+  "fermenterMax": 23,
+  "defaultBatch": 21,
+  "strikeOffset": 7,
+  "spargeTemp": 75,
+  "spargeMethod": "cooler",
+  "sourceAlkalinity": 205,
+  "crsFactor": 185,
+  "dwbPerL": 0.5,
+  "campdenLitresPerTablet": 64,
+  "wcf": 1.04
+}

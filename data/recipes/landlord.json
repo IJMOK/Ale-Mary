@@ -1,0 +1,34 @@
+{
+  "id": "landlord",
+  "name": "Timothy Taylor Landlord Clone",
+  "style": "Yorkshire Pale Ale",
+  "source": "BKT (brewkegtap.co.uk) kit",
+  "description": "BKT's take on Timothy Taylor's Landlord from Keighley. Golden Promise for a complex malt base, a little wheat for head, a touch of black malt for colour.",
+  "batch": { "volume": 20, "efficiency": 75 },
+  "planVolume": 23,
+  "og": 1.042, "fg": 1.007, "ibu": 38, "abv": 4.6,
+  "boilMins": 60,
+  "fermentables": [
+    { "name": "Golden Promise (Thomas Fawcett)", "kg": 3.6, "potential": 308, "ebc": 5 },
+    { "name": "Crisp Wheat Malt", "kg": 0.13, "potential": 308, "ebc": 4 },
+    { "name": "Crisp Black Malt", "kg": 0.03, "potential": 209, "ebc": 1400 }
+  ],
+  "hops": [
+    { "name": "East Kent Goldings", "g": 25, "aa": 5.5, "time": 60, "use": "boil" },
+    { "name": "Styrian Goldings Celeia", "g": 25, "aa": 4.0, "time": 60, "use": "boil" },
+    { "name": "Styrian Goldings Celeia", "g": 15, "aa": 4.0, "time": 5, "use": "boil" },
+    { "name": "Fuggles", "g": 15, "aa": 4.5, "time": 0, "use": "boil" }
+  ],
+  "yeast": { "name": "Fermentis SafAle S-04", "amount": "1 sachet", "attenuation": 77 },
+  "others": [ { "name": "Protafloc tablet", "amount": 0.5, "unit": "tab", "time": 10, "use": "boil", "scale": false } ],
+  "mash": [ { "name": "Main mash", "temp": 65, "mins": 60 }, { "name": "Mash out", "temp": 75, "mins": 10 } ],
+  "fermentation": [
+    { "phase": "Pitch & primary", "temp": 18, "days": 3, "notes": "Keep probe insulated on keg side. Clean ester control." },
+    { "phase": "Diacetyl rest", "temp": 20, "days": 4, "notes": "Raise temp for full attenuation and clean-up." },
+    { "phase": "Cold crash & carbonate", "temp": 3, "days": 3, "notes": "2.0 vols CO2." }
+  ],
+  "carbonation": 2.0,
+  "water": { "profile": "bitter", "targetAlk": 39, "dwbPerL": 0.5 },
+  "notes": "No hop spider needed: G30 false bottom over the pump inlet filters hop debris. At flameout stir a gentle whirlpool and rest covered 10–15 min before pump + counterflow chiller.",
+  "tags": ["favourite"]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "2026-10-10-landlord",
+  "recipeId": "landlord",
+  "recipe": {
+    "id": "landlord",
+    "name": "Timothy Taylor Landlord Clone",
+    "style": "Yorkshire Pale Ale",
+    "source": "BKT (brewkegtap.co.uk) kit",
+    "description": "BKT's take on Timothy Taylor's Landlord from Keighley. Golden Promise for a complex malt base, a little wheat for head, a touch of black malt for colour.",
+    "batch": {
+      "volume": 20,
+      "efficiency": 75
+    },
+    "planVolume": 23,
+    "og": 1.042,
+    "fg": 1.007,
+    "ibu": 38,
+    "abv": 4.6,
+    "boilMins": 60,
+    "fermentables": [
+      {
+        "name": "Golden Promise (Thomas Fawcett)",
+        "kg": 3.6,
+        "potential": 308,
+        "ebc": 5
+      },
+      {
+        "name": "Crisp Wheat Malt",
+        "kg": 0.13,
+        "potential": 308,
+        "ebc": 4
+      },
+      {
+        "name": "Crisp Black Malt",
+        "kg": 0.03,
+        "potential": 209,
+        "ebc": 1400
+      }
+    ],
+    "hops": [
+      {
+        "name": "East Kent Goldings",
+        "g": 25,
+        "aa": 5.5,
+        "time": 60,
+        "use": "boil"
+      },
+      {
+        "name": "Styrian Goldings Celeia",
+        "g": 25,
+        "aa": 4,
+        "time": 60,
+        "use": "boil"
+      },
+      {
+        "name": "Styrian Goldings Celeia",
+        "g": 15,
+        "aa": 4,
+        "time": 5,
+        "use": "boil"
+      },
+      {
+        "name": "Fuggles",
+        "g": 15,
+        "aa": 4.5,
+        "time": 0,
+        "use": "boil"
+      }
+    ],
+    "yeast": {
+      "name": "Fermentis SafAle S-04",
+      "amount": "1 sachet",
+      "attenuation": 77
+    },
+    "others": [
+      {
+        "name": "Protafloc tablet",
+        "amount": 0.5,
+        "unit": "tab",
+        "time": 10,
+        "use": "boil",
+        "scale": false
+      }
+    ],
+    "mash": [
+      {
+        "name": "Main mash",
+        "temp": 65,
+        "mins": 60
+      },
+      {
+        "name": "Mash out",
+        "temp": 75,
+        "mins": 10
+      }
+    ],
+    "fermentation": [
+      {
+        "phase": "Pitch & primary",
+        "temp": 18,
+        "days": 3,
+        "notes": "Keep probe insulated on keg side. Clean ester control."
+      },
+      {
+        "phase": "Diacetyl rest",
+        "temp": 20,
+        "days": 4,
+        "notes": "Raise temp for full attenuation and clean-up."
+      },
+      {
+        "phase": "Cold crash & carbonate",
+        "temp": 3,
+        "days": 3,
+        "notes": "2.0 vols CO2."
+      }
+    ],
+    "carbonation": 2,
+    "water": {
+      "profile": "bitter",
+      "targetAlk": 39,
+      "dwbPerL": 0.5
+    },
+    "notes": "No hop spider needed: G30 false bottom over the pump inlet filters hop debris. At flameout stir a gentle whirlpool and rest covered 10–15 min before pump + counterflow chiller.",
+    "tags": [
+      "favourite"
+    ]
+  },
+  "date": "2026-10-10",
+  "status": "done",
+  "pitchDate": "2026-10-10",
+  "plan": {
+    "volume": 23,
+    "efficiency": 85,
+    "gScale": 1.069,
+    "fermentables": [
+      {
+        "name": "Golden Promise (Thomas Fawcett)",
+        "kg": 3.6,
+        "potential": 308,
+        "ebc": 5
+      },
+      {
+        "name": "Crisp Wheat Malt",
+        "kg": 0.13,
+        "potential": 308,
+        "ebc": 4
+      },
+      {
+        "name": "Crisp Black Malt",
+        "kg": 0.03,
+        "potential": 209,
+        "ebc": 1400
+      }
+    ],
+    "hops": [
+      {
+        "name": "East Kent Goldings",
+        "g": 29,
+        "aa": 5.5,
+        "time": 60,
+        "use": "boil"
+      },
+      {
+        "name": "Styrian Goldings Celeia",
+        "g": 29,
+        "aa": 4,
+        "time": 60,
+        "use": "boil"
+      },
+      {
+        "name": "Styrian Goldings Celeia",
+        "g": 17,
+        "aa": 4,
+        "time": 5,
+        "use": "boil"
+      },
+      {
+        "name": "Fuggles",
+        "g": 17,
+        "aa": 4.5,
+        "time": 0,
+        "use": "boil"
+      }
+    ],
+    "others": [
+      {
+        "name": "Protafloc tablet",
+        "amount": 0.5,
+        "unit": "tab",
+        "time": 10,
+        "use": "boil",
+        "scale": false
+      }
+    ],
+    "grain": 3.76,
+    "vol": {
+      "intoFerm": 23,
+      "postBoil": 25,
+      "preBoil": 28.5,
+      "total": 31.5,
+      "mash": 14.8,
+      "sparge": 16.7
+    },
+    "water": {
+      "source": 205,
+      "target": 39,
+      "crsPerL": 0.9,
+      "crsMl": 28.3,
+      "residual": 39,
+      "dwbG": 15.8,
+      "campden": 0.75
+    },
+    "preBoilSG": 1.034,
+    "og": 1.039,
+    "fg": 1.009,
+    "abv": 3.9,
+    "ibu": 29,
+    "ebc": 15,
+    "strike": 72,
+    "overfill": false
+  },
+  "equipment": {
+    "name": "Grainfather G30",
+    "efficiency": 85,
+    "boilOffPerHr": 3.5,
+    "grainAbsorption": 0.8,
+    "mashThickness": 3,
+    "mashDeadspace": 3.5,
+    "kettleLoss": 2,
+    "fermenterMax": 23,
+    "defaultBatch": 21,
+    "strikeOffset": 7,
+    "spargeTemp": 75,
+    "spargeMethod": "cooler",
+    "sourceAlkalinity": 205,
+    "crsFactor": 185,
+    "dwbPerL": 0.5,
+    "campdenLitresPerTablet": 64,
+    "wcf": 1.04
+  },
+  "readings": {
+    "alkalinity": "205",
+    "totalWater": "31",
+    "preBoilVol": "26.5",
+    "preBoilSG": "9.5",
+    "preBoilSGBrix": 9.5,
+    "og": "1.042"
+  },
+  "steps": {},
+  "timers": {},
+  "ferment": [],
+  "tasting": {
+    "rating": 5,
+    "notes": "Brewer's verdict: awesome."
+  },
+  "lessons": "Pre-boil came up at 26.5 L instead of 28 L but still hit 1.042 OG, so efficiency on the G30 is higher than planned.",
+  "notes": "Logged from the paper sheet dated 10/10/26 (Campden noted as 0.26 g)."
+}
