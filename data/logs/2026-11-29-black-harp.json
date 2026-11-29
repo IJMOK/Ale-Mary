@@ -1,0 +1,200 @@
+{
+  "id": "2026-11-29-black-harp",
+  "recipeId": "black-harp",
+  "recipe": {
+    "id": "black-harp",
+    "name": "Black Harp",
+    "style": "Irish Dry Stout",
+    "source": "BKT (brewkegtap.co.uk) kit 56515",
+    "description": "Simple Irish dry stout: Maris Otter, flaked barley for smoothness and head, roasted barley for roast and dryness, Fuggles for earthy bitterness.",
+    "batch": {
+      "volume": 20,
+      "efficiency": 75
+    },
+    "planVolume": 18,
+    "og": 1.045,
+    "fg": 1.012,
+    "ibu": 37,
+    "abv": 4.3,
+    "boilMins": 60,
+    "fermentables": [
+      {
+        "name": "Crisp Maris Otter",
+        "kg": 2.5,
+        "potential": 317,
+        "ebc": 6
+      },
+      {
+        "name": "Crisp Flaked Barley",
+        "kg": 0.96,
+        "potential": 267,
+        "ebc": 3
+      },
+      {
+        "name": "Crisp Roasted Barley",
+        "kg": 0.39,
+        "potential": 209,
+        "ebc": 1300
+      }
+    ],
+    "hops": [
+      {
+        "name": "Fuggles",
+        "g": 60,
+        "aa": 4.5,
+        "time": 60,
+        "use": "boil"
+      }
+    ],
+    "yeast": {
+      "name": "Fermentis SafAle S-04",
+      "amount": "1 sachet",
+      "attenuation": 73
+    },
+    "others": [
+      {
+        "name": "Protafloc tablet",
+        "amount": 0.25,
+        "unit": "tab",
+        "time": 10,
+        "use": "boil",
+        "scale": false
+      }
+    ],
+    "mash": [
+      {
+        "name": "Main mash",
+        "temp": 65,
+        "mins": 60
+      },
+      {
+        "name": "Mash out",
+        "temp": 74,
+        "mins": 5
+      }
+    ],
+    "fermentation": [
+      {
+        "phase": "Pitch & primary",
+        "temp": 19,
+        "days": 10,
+        "notes": "Keep probe insulated on keg side."
+      },
+      {
+        "phase": "Cold crash & condition",
+        "temp": 3,
+        "days": 4,
+        "notes": "1.8 vols CO2, or 70/30 mixed gas for a creamy cascading head."
+      }
+    ],
+    "carbonation": 1.8,
+    "water": {
+      "profile": "stout",
+      "targetAlk": 130,
+      "dwbPerL": 0.5
+    },
+    "notes": "Reduced AMS keeps residual alkalinity up to buffer the roasted barley's acidity (BKT add 3 g chalk for soft water; hard water doesn't need it).",
+    "tags": []
+  },
+  "date": "2026-11-29",
+  "status": "brewing",
+  "plan": {
+    "volume": 18,
+    "efficiency": 85,
+    "gScale": 0.937,
+    "fermentables": [
+      {
+        "name": "Crisp Maris Otter",
+        "kg": 2.342,
+        "potential": 317,
+        "ebc": 6
+      },
+      {
+        "name": "Crisp Flaked Barley",
+        "kg": 0.899,
+        "potential": 267,
+        "ebc": 3
+      },
+      {
+        "name": "Crisp Roasted Barley",
+        "kg": 0.365,
+        "potential": 209,
+        "ebc": 1300
+      }
+    ],
+    "hops": [
+      {
+        "name": "Fuggles",
+        "g": 54,
+        "aa": 4.5,
+        "time": 60,
+        "use": "boil"
+      }
+    ],
+    "others": [
+      {
+        "name": "Protafloc tablet",
+        "amount": 0.25,
+        "unit": "tab",
+        "time": 10,
+        "use": "boil",
+        "scale": false
+      }
+    ],
+    "grain": 3.61,
+    "vol": {
+      "intoFerm": 18,
+      "postBoil": 20,
+      "preBoil": 23.5,
+      "total": 26.4,
+      "mash": 14.3,
+      "sparge": 12.1
+    },
+    "water": {
+      "source": 205,
+      "target": 130,
+      "crsPerL": 0.41,
+      "crsMl": 10.7,
+      "residual": 130,
+      "dwbG": 13.2,
+      "campden": 0.5
+    },
+    "preBoilSG": 1.038,
+    "og": 1.045,
+    "fg": 1.012,
+    "abv": 4.3,
+    "ibu": 29,
+    "ebc": 71,
+    "strike": 72,
+    "overfill": false
+  },
+  "equipment": {
+    "name": "Grainfather G30",
+    "efficiency": 85,
+    "boilOffPerHr": 3.5,
+    "grainAbsorption": 0.8,
+    "mashThickness": 3,
+    "mashDeadspace": 3.5,
+    "kettleLoss": 2,
+    "fermenterMax": 23,
+    "defaultBatch": 21,
+    "strikeOffset": 7,
+    "spargeTemp": 75,
+    "spargeMethod": "cooler",
+    "sourceAlkalinity": 205,
+    "crsFactor": 185,
+    "dwbPerL": 0.5,
+    "campdenLitresPerTablet": 64,
+    "wcf": 1.04
+  },
+  "readings": {},
+  "steps": {
+    "clean": "2026-11-29T13:17:17.083Z"
+  },
+  "timers": {},
+  "ferment": [],
+  "tasting": {},
+  "lessons": "",
+  "notes": "",
+  "addsDone": {}
+}
