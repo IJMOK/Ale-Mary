@@ -218,11 +218,17 @@
       "start": 1796028289146,
       "dur": 300,
       "paused": 875.856
+    },
+    "boil": {
+      "start": 1796030926733,
+      "dur": 3600
     }
   },
   "ferment": [],
   "tasting": {},
   "lessons": "",
   "notes": "",
-  "addsDone": {}
+  "addsDone": {
+    "boil:0": "done"
+  }
 }
