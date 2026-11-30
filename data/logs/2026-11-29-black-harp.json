@@ -191,7 +191,12 @@
   "steps": {
     "clean": "2026-11-29T13:17:17.083Z"
   },
-  "timers": {},
+  "timers": {
+    "mash0": {
+      "start": 1796024539026,
+      "dur": 3600
+    }
+  },
   "ferment": [],
   "tasting": {},
   "lessons": "",
