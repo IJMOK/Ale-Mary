@@ -229,6 +229,7 @@
   "lessons": "",
   "notes": "",
   "addsDone": {
-    "boil:0": "done"
+    "boil:0": "done",
+    "boil:1": "alerted"
   }
 }
